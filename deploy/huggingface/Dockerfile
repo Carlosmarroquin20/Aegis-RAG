@@ -58,7 +58,7 @@ RUN apt-get update && apt-get upgrade -y \
 
 WORKDIR /app
 
-FROM ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 AS uv
+FROM ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f AS uv
 
 # ── Stage 3: dependencies, embedding model and the indexed corpus ─────────────
 FROM base AS builder
